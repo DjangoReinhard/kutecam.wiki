@@ -5,11 +5,11 @@ Actually step- and brep-file format is supported. brep-format is more reliably (
 
 ![Intro](res/kc013.jpg)
 
-### 1. [Installation](install.md)
-### 2. [Application Setup](setup.md)
-### 3. [Model Setup](model.md)
+### 1. [Installation](install)
+### 2. [Application Setup](setup)
+### 3. [Model Setup](model)
 ### 4. Operations
-####    - [Clamping Plug Operations](plug.md)
-####    - [Drill Operations](drill.md)
-####    - [Contour Operations](contour.md)
-####    - [Sweep Operation](sweep.md)
+####    - [Clamping Plug Operations](plug)
+####    - [Drill Operations](drill)
+####    - [Contour Operations](contour)
+####    - [Sweep Operation](sweep)
