@@ -5,7 +5,7 @@ from mainmenu, go to menu **"Setup"** and select submenu item **"Misc"**.
 ![application setup](res/kcw001.jpg)
 
 ## Material
-List of material is just a list of "words" used as keyword to separate and identify working parameters of each tool. Setup of tools has its own [wiki-page](tools.md).
+List of material is just a list of "words" used as keyword to separate and identify working parameters of each tool. Setup of tools has its own [wiki-page](tools).
 
 ## Behaviour of rotation axis
 define which part of the machine rotates: table (workpiece) or spindle (tool). This information is used on gcode generation.
@@ -29,7 +29,7 @@ When all parts are located at the right position, select each part once and expo
 
 Back in kuteCAM, you can load each model to its appropriate place. You'll see a preview on the right. Add a name for your vise and press **Add**.
 
-#### Continue with [Tool setup](tools.md)
+#### Continue with [Tool setup](tools)
 
 ---
-[Wiki Home](https://github.com/DjangoReinhard/kutecam.wiki.git)
+[Wiki Home](https://github.com/DjangoReinhard/kutecam/wiki)
