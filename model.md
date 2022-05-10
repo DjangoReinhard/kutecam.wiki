@@ -12,7 +12,7 @@ When orientation and location of the model suits your needs, press the "**Set**"
 
 ![size workpiece](res/kcw-mod003.jpg)
 
-Workpiece is created based on fix offset to model, so change to real workpiece size and model relative location. Keep in mind, that you may need a clamping plug, so reserve that dimension in mind. Size spinboxes shrink or enlarge workpiece, position spinboxes move workpiece relative to model.
+Workpiece is created based on fix offset to model, so change to real workpiece size and model relative location. Keep in mind, that you may need a clamping plug, so reserve that dimension in mind. *Size* spinboxes shrink or enlarge workpiece, *position* spinboxes move workpiece relative to model.
 With everything ok, press next "**Set**"-Button.
 
 ![size clamping plug](res/kcw-mod004.jpg)
@@ -22,7 +22,7 @@ When your clamping plug is defined, press "**Set**"-Button to select your vise m
 
 ![choose vise](res/kcw-mod005.jpg)
 
-When your preparation of vise parts was successful, kuteCAM positions the vise right at the clamping plug. You may (re-)position each part of the vise indepentantly to complete visual representation.
+When your preparation of vise parts was successful, kuteCAM positions the vise right at the clamping plug. You may (re-)position each part of the vise independently to complete visual representation.
 
 After pressing the last "**Set**"-Button your model is prepared to be saved as project file. Go to main-menu, "*File*"-menu and choose "**save Project as**".
 
