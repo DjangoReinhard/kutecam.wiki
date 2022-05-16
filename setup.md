@@ -1,16 +1,30 @@
 # Application Setup
 
-from mainmenu, go to menu **"Setup"** and select submenu item **"Misc"**.
+from mainmenu, go to menu **"Setup"** and select submenu item **"Preferences"**.
+
+## first section are the preferences for gcode generation
 
 ![application setup](res/kcw001.jpg)
 
-## Material
-List of material is just a list of "words" used as keyword to separate and identify working parameters of each tool. Setup of tools has its own [wiki-page](tools).
-
-## Behaviour of rotation axis
+### Behaviour of rotation axis
 define which part of the machine rotates: table (workpiece) or spindle (tool). This information is used on gcode generation.
 
+### File creation
+Then choose, whether you like gcode of all operations in one single file, or one file for each operation. Separate files for each operations are supposed for machines without tool changer, so these files don't contain tool change commands.
+
+In case you like to have tool change commands in separate files anyway, select that checkbox.
+
+## Material
+
+![application setup](res/kcw002.jpg)
+
+List of material is just a list of "words" used as keyword to separate and identify working parameters of each tool. Setup of tools has its own [wiki-page](tools).
+
+
 ## Vises
+
+![application setup](res/kcw004.jpg)
+
 you can use the provided vise or a model you created or just download the model of your vise. In case you download a model from your vise vendor, its good to prepare the model with freecad before using it in kuteCAM.
 
 ### prepare downloaded vise model

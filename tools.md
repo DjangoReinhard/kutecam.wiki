@@ -5,14 +5,16 @@ Tool setup page consists of 3 areas:
 - tool dimension settings
 - cutting parameters
 
-![Tool Definition](res/kcw-tools001.jpg)
+![Tool Definition](res/kcw003.jpg)
 
-To create a new tool entry hit **[Insert]** key in tool table list.
+To create a new tool entry hit **[Insert]** key in list of tools.
 
-Values from *tool dimension* area are the fixed properties of a tool, whereas values from *Cutting Parameters* are default values, which can be overridden at each operation.
+**Properties** page contains the fixed properties of a tool, whereas  **Cutting Parameters** page contains default values, which can be overridden at each operation.
 
 Value of *cutting depth* depends on the tool form. If the shank diameter is bigger than the flute diameter, **cutting depth** is *flute length*. If shank diameter is smaller than flute diameter, **cutting depth** is *free length*.
 **cutting depth** is max. cutting depth, this tool can be used with.
+
+![Tool Definition](res/kcw005.jpg)
 
 **cutting depth** from *Cutting Parameters* is the depth of a single cut operation.
 
