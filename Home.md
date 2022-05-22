@@ -1,7 +1,7 @@
 # Welcome to the kuteCAM wiki!
 
-kutecam is a kde-application (therefore first letter 'k') and intended to create gcode from 3d model data.
-Actually step- and brep-file format is supported as model input data. brep-format seems to be more reliably (*Imho*).
+kutecam is intended to create gcode from 3d model data.
+Actually step- and brep-file format is supported as model input data. (brep-format seems to be more reliably *IMHO*).
 
 ![Intro](res/kc013.jpg)
 
@@ -13,3 +13,18 @@ Actually step- and brep-file format is supported as model input data. brep-forma
     - ### [Drill Operations](drill)
     - ### [Contour Operations](contour)
     - ### [Sweep Operation](sweep)
+- ## [GCode generation](gcode)
+- ## [GCode postprocessors](postproc)
+
+-
+
+## Work in progress! Currently working:
+- #### different selections for drill drill cycles
+- #### milling of plane faces
+- #### milling of open pockets (concave contours)
+- #### milling of clamping plugs
+- #### milling of vertical faces
+- #### implemented postprocessors:
+   - Fanuc
+   - Heidenhain
+   - Sinumeric

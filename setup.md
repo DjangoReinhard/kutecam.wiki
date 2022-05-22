@@ -10,6 +10,8 @@ from mainmenu, go to menu **"Setup"** and select submenu item **"Preferences"**.
 define which part of the machine rotates: table (workpiece) or spindle (tool). This information is used on gcode generation.
 
 ### File creation
+Select the preprocessor that matches gcode variant of your machine.
+
 Then choose, whether you like gcode of all operations in one single file, or one file for each operation. Separate files for each operations are supposed for machines without tool changer, so these files don't contain tool change commands.
 
 In case you like to have tool change commands in separate files anyway, select that checkbox.

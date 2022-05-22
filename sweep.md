@@ -8,7 +8,7 @@ Select the tool to use and adjust the cutting parameters. Selecting "**Operation
 
 ![Sweep Operation](res/kcw-sweep001.jpg)
 
-If the cutpart (colored in cyan) is not the part you want to cut, toggle "**invert In/Out**"-Checkbox and choose "**Operations**" -> "**Create Toolpath**" again.
+If the cutpart (colored in cyan) is not the part you want to cut, toggle "**invert In/Out**"-Checkbox and choose "**Operations**" -> "**Reprocess Selection**".
 
 ![Sweep Operation](res/kc002.jpg)
 

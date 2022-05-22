@@ -6,6 +6,8 @@ From main-menu -> *File*-menu you can choose "**open CAD File**" to load a 3D-mo
 
 Therefore you can rotate the model (using spinboxes A/B/C) as well as move it (with spinboxes X/Y/Z).
 
+Additionally you can add some comment, which will be added to generated gcode file.
+
 ![rotate and move Model](res/kcw-mod002.jpg)
 
 When orientation and location of the model suits your needs, press the "**Set**"-Button.

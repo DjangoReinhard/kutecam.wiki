@@ -1,8 +1,11 @@
 # Drill Operation
 
+Select a circle or cylinder face from a hole and then choose
+**Main menue -> Operations -> New -> Drill Cycle**.
+
 ![Drill Operation](res/kcw-drill001.jpg)
 
-A drill operation is an operation of one drill tool, with one diameter and one drilling depth.
+A drill operation is an operation of **one** drill tool, with **one** diameter and **one** drilling depth.
 
 You can select drill targets by clicking on a circle or by selecting a cylinder face. The latter has the advantage, that kuteCAM can determine the depth of the hole. You can always overwrite that value by changing "**Depth**" value.
 
@@ -18,7 +21,14 @@ Drilling works with canned cycles:
 - **G84** - Tapping
 - **G85** - Boring Cycle
 
-Each may require different parameters. Set them in UI and postprocessor takes the one it needs. 
+Each may require different parameters. Set them in UI and postprocessor takes the one it needs.
+
+For convenience you can select a face with many holes. Then create a Drill Operation. kuteCAM treats every circle in the selected face as drill target. Most probably not what you want ...
+
+... so go to notebook tab **Targets**, select the unwanted drill target (*position / radius*) and press **[Delete]**.
+
+![Drill Operation](res/kcw-drill003.jpg)
+
 
 
 ## Note:
