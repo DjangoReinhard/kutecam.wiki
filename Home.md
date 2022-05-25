@@ -28,3 +28,8 @@ Actually step- and brep-file format is supported as model input data. (brep-form
    - Fanuc
    - Heidenhain
    - Sinumeric
+
+## Helpers
+To be able to select small invisible parts, you can hide half of view, so all internals are accessible
+
+![Helpers](res/kcw006.jpg)
