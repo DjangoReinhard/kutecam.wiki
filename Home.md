@@ -1,13 +1,14 @@
 # Welcome to the kuteCAM wiki!
 
-kutecam is intended to create gcode from 3d model data.
-Actually step- and brep-file format is supported as model input data. (brep-format seems to be more reliably *IMHO*).
+kutecam is intended to create gcode from 3d model data. Allthough I use blender as CAD and for so have only stl as exchange format, **kuteCAM** currently supports only step- and brep-file as model input data. (brep-format seems to be more reliably *IMHO*). Freecad does a good job on format conversion, so its pretty easy to convert from stl to step and/or from step to brep ...
+
 
 ![Intro](res/kc013.jpg)
 
 - ## [Installation](install)
 - ## [Application Setup](setup)
 - ## [Model Setup](model)
+- ## [Helpers](helpers)
 - ## Operations
     - ### [Clamping Plug Operations](plug)
     - ### [Drill Operations](drill)
@@ -28,8 +29,3 @@ Actually step- and brep-file format is supported as model input data. (brep-form
    - Fanuc
    - Heidenhain
    - Sinumeric
-
-## Helpers
-To be able to select small invisible parts, you can hide half of view, so all internals are accessible
-
-![Helpers](res/kcw006.jpg)
