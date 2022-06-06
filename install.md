@@ -15,5 +15,7 @@
         actually there exists no installation routine for kuteCAM,
         so you have to run it from your build directory.
 
+#### Continue with [Application setup](setup)
+
 ---
 [Wiki Home](https://github.com/DjangoReinhard/kutecam/wiki)

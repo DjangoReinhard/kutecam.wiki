@@ -22,5 +22,7 @@ When you hit **Add** from *Cutting Parameters*, you can choose one of the materi
 
 Once your tooltable is complete, goto main menu -> *File*-menu and choose "**save tools**". Your tooltable will be exported to a file which you can reload any time you want.
 
+#### Continue with [Model setup](model)
+
 ---
 [Wiki Home](https://github.com/DjangoReinhard/kutecam/wiki)
