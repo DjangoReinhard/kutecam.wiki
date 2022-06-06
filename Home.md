@@ -21,11 +21,16 @@ kutecam is intended to create gcode from 3d model data. Allthough I use blender 
 
 ## Work in progress! Currently working:
 - #### different selections for drill drill cycles
-- #### milling of plane faces
+- #### milling of plane faces (*see sweep*)
 - #### milling of open pockets (concave contours)
-- #### milling of clamping plugs
-- #### milling of vertical faces
+- #### milling of clamping plugs  
+- #### milling of vertical faces (*see sweep*)
+- #### milling of circular pockets (*see contour*)
+- #### milling of a cylinder above a face (*see contour*)
 - #### implemented postprocessors:
    - Fanuc
    - Heidenhain
    - Sinumeric
+
+### Support of other languages:
+   - actually english and german
