@@ -9,6 +9,16 @@ Before creation of toolpath you need to change **Waterline** value. You see a sm
 
 Use **Depth** value to determine the depth of the pockets.
 
+# NEW:
+- support for **circular pockets**
+
+  ![Circular pocket](res/kcw_c003.jpg)
+
+- support for milling of **cylinders**
+
+  ![Cylinder](res/kcw_c002.jpg)
+
+
 ## Note:
         if you need to select a different tool, set **Speed [Vc]** to 0. Only if speed is set to 0,
         the default cutting parameters of the new tools are imported.
