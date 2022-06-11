@@ -27,7 +27,7 @@ kutecam is intended to create gcode from 3d model data. Allthough I use blender 
 - #### milling of vertical faces (*see sweep*)
 - #### milling of circular pockets (*see contour*)
 - #### milling of a cylinder above a face (*see contour*)
-- #### implemented postprocessors:
+- #### implemented postprocessors (implemented as Qt-plugin):
    - Fanuc
    - Heidenhain
    - Sinumeric
